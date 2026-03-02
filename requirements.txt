@@ -1,0 +1,13 @@
+langchain==0.3.26
+flask==3.1.1 
+sentence-transformers==4.1.0
+pypdf==5.6.1 
+python-dotenv==1.1.0
+langchain-openai==0.3.24
+langchain-community==0.3.26
+langchain-huggingface==0.0.6
+faiss-cpu==1.7.4
+cohere==5.11.12
+pillow==12.1.1
+pytesseract==0.3.13
+opencv-python==4.13.0.92
